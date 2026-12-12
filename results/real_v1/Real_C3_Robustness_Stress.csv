@@ -1,0 +1,10 @@
+﻿scenario,model,pr_auc,f1,false_alerts_per_week
+Standard_Real_Test,C1_proposed,0.6288,0.7059,0.73
+Standard_Real_Test,M1_tfidf_lr,0.4837,0.3478,20.51
+Standard_Real_Test,M0_rule_count,0.1147,0.1667,0.73
+Missing_50%_Metadata,C1_proposed,0.6483,0.7298,0.59
+Missing_50%_Metadata,M1_tfidf_lr,0.6567,0.4527,20.51
+Missing_50%_Metadata,M0_rule_count,0.2744,0.2454,0.73
+High_Repost_Rumor_300%,C1_proposed,0.6288,0.7059,0.73
+High_Repost_Rumor_300%,M1_tfidf_lr,0.3474,0.2222,39.56
+High_Repost_Rumor_300%,M0_rule_count,0.0678,0.0465,23.45

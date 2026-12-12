@@ -1,0 +1,20 @@
+{
+  "campaign_id": "CAMP_JAGAKARSA_MARTABAK_202612",
+  "n_social_posts": 16,
+  "unique_authors": 16,
+  "platforms": {
+    "tiktok": 16
+  },
+  "first_social_post_wib": "2026-12-08T16:00:00+07:00",
+  "second_independent_post_wib": "2026-12-08T17:30:00+07:00",
+  "matched_a2_news_count": 1,
+  "a2_news_confirmed_dates": [
+    {
+      "incident_id": "NEWS_A2_0059",
+      "source_authority": "Pojoksatu",
+      "confirmed_at": "2026-12-09T09:44:00+00:00",
+      "title_or_summary": "Modus Penipuan Baru Bikin Melongo, Kedai Martabak di Jagakarsa Rugi Usai Kode QRIS Ditimpa Stiker Palsu"
+    }
+  ],
+  "empirical_lead_time_hours": 23.2
+}

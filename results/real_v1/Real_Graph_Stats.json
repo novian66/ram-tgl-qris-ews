@@ -1,0 +1,16 @@
+{
+  "n_posts": 1517,
+  "n_authors": 1425,
+  "n_merchants": 48,
+  "n_regions": 64,
+  "n_qris_refs": 8,
+  "n_threads": 362,
+  "total_entity_nodes": 3424,
+  "total_hetero_relations": 3227,
+  "platforms_total": {
+    "tiktok": 1078,
+    "instagram": 272,
+    "threads": 167
+  },
+  "b3_causal_post_edges": 4283
+}

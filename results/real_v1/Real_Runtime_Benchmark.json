@@ -1,0 +1,10 @@
+{
+  "hardware": "x86_64",
+  "test_clusters": 139,
+  "test_posts": 256,
+  "mean_cluster_build_ms": 47.24,
+  "mean_ensemble_infer_ms": 119.39,
+  "mean_total_e2e_ms": 166.63,
+  "mean_ms_per_cluster": 1.199,
+  "mean_ms_per_post": 0.651
+}
